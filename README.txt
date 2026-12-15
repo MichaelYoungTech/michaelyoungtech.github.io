@@ -1,34 +1,33 @@
-Highlights by HTML5 UP
-html5up.net | @ajlkn
-Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+# Hey, I'm Michael Young 👋
 
+**Enterprise Application Development | AI & Automation | Oracle Applications | U.S. Coast Guard Veteran**
 
-Just a fun little single pager I whipped up to test out my new scroll events plugin
-(github.com/ajlkn/jquery.scrollex). Clean, simple, fully responsive, and loaded with
-all the usual pre-styled elements. Enjoy :)
+I'm a technology professional based in the Atlanta area, with experience in enterprise application development, software testing, application support, systems integration, and practical AI automation. I bring a service-oriented approach to solving problems and collaborating across teams.
 
-Demo images* courtesy of Unsplash, a radtastic collection of CC0 (public domain) images
-you can use for pretty much whatever.
+### 🔧 Technologies & capabilities
 
-(* = Not included)
+- **Enterprise applications:** Oracle Field Service, Oracle Customer Care & Billing, Oracle Managed File Transfer
+- **Software delivery:** Azure DevOps, application testing, defect investigation, incident triage, systems integration
+- **Development:** JavaScript, HTML, CSS, React.js, GitHub
+- **AI & automation:** Claude Code, Microsoft Copilot, ChatGPT, agentic AI proof-of-concept workflows
+- **Analytics:** Data visualization and predictive analytics initiatives
 
-Feedback, bug reports, and comments are not only welcome, but strongly encouraged :)
+### 🤖 Selected AI projects
 
-AJ
-aj@lkn.io | @ajlkn
+- **[News & Market Intelligence Digest](https://michaelyoungtech.github.io/news-intelligence.html)**: Agentic proof of concept for gathering news and market trends and delivering email updates.
+- **[AI-Assisted Code & SQL Troubleshooting](https://michaelyoungtech.github.io/code-sql-assistant.html)**: Proof of concept for analyzing technical issues and suggesting debugging approaches.
 
-PS: Not sure how to get that contact form working? Give formspree.io a try (it's awesome).
+*These are high-level project descriptions, not claims of production deployment. No proprietary source code or internal data is shared here.*
 
+### ⚓ Service & mentorship
 
-Credits:
+I'm a U.S. Coast Guard veteran and volunteer Assistant Coordinator, Resume Coach, and Peer Mentor with Code Platoon. I've supported eight cohorts and mentored 12 veterans transitioning into technology careers.
 
-	Demo Images:
-		Unsplash (unsplash.com)
+### 🔗 Connect
 
-	Icons:
-		Font Awesome (fontawesome.io)
+- 🌐 [Portfolio](https://michaelyoungtech.github.io/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/myoung02/)
+- 📄 [Resume](https://michaelyoungtech.github.io/Michael_Young_Resume.pdf)
+- ✉️ [Email](mailto:michael.b.young02@gmail.com)
 
-	Other:
-		jQuery (jquery.com)
-		Scrollex (github.com/ajlkn/jquery.scrollex)
-		Responsive Tools (github.com/ajlkn/responsive-tools)
+**Still standing. Still learning. Still building.**
